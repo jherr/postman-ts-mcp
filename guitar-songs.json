@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "title": "Stairway to Heaven",
+    "artist": "Led Zeppelin"
+  },
+  {
+    "id": 2,
+    "title": "Hotel California",
+    "artist": "Eagles"
+  },
+  {
+    "id": 3,
+    "title": "Wonderwall",
+    "artist": "Oasis"
+  },
+  {
+    "id": 4,
+    "title": "Love Me Do",
+    "artist": "The Beatles"
+  },
+  {
+    "id": 5,
+    "title": "Smells Like Teen Spirit",
+    "artist": "Nirvana"
+  }
+]
